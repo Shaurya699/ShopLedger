@@ -1,0 +1,474 @@
+{
+  "nextOrderId": 1009,
+  "nextSettlementId": 502,
+  "products": [
+    {
+      "id": 1,
+      "sku": "GRN-001",
+      "name": "Indrayani Basmati Rice 5kg",
+      "category": "Staples & Grains",
+      "unit": "bag",
+      "hsn": "1006",
+      "price": 640,
+      "stock": 18,
+      "reserved": 2,
+      "reorderLevel": 10
+    },
+    {
+      "id": 2,
+      "sku": "GRN-002",
+      "name": "Unpolished Toor Dal 1kg",
+      "category": "Staples & Grains",
+      "unit": "pkt",
+      "hsn": "0713",
+      "price": 165,
+      "stock": 28,
+      "reserved": 0,
+      "reorderLevel": 15
+    },
+    {
+      "id": 3,
+      "sku": "GRN-003",
+      "name": "Kolhapuri Thick Poha 500g",
+      "category": "Staples & Grains",
+      "unit": "pkt",
+      "hsn": "1104",
+      "price": 48,
+      "stock": 35,
+      "reserved": 0,
+      "reorderLevel": 20
+    },
+    {
+      "id": 4,
+      "sku": "OIL-001",
+      "name": "Cold-Pressed Sunflower Oil 1L",
+      "category": "Oils & Spices",
+      "unit": "btl",
+      "hsn": "1512",
+      "price": 190,
+      "stock": 22,
+      "reserved": 4,
+      "reorderLevel": 12
+    },
+    {
+      "id": 5,
+      "sku": "OIL-002",
+      "name": "Cold-Pressed Groundnut Oil 5L",
+      "category": "Oils & Spices",
+      "unit": "jar",
+      "hsn": "1508",
+      "price": 1120,
+      "stock": 9,
+      "reserved": 1,
+      "reorderLevel": 8
+    },
+    {
+      "id": 6,
+      "sku": "DRY-001",
+      "name": "A2 Gir Cow Ghee 500ml",
+      "category": "Dairy & Ghee",
+      "unit": "jar",
+      "hsn": "0405",
+      "price": 450,
+      "stock": 1,
+      "reserved": 0,
+      "reorderLevel": 5
+    },
+    {
+      "id": 7,
+      "sku": "DRY-002",
+      "name": "Pasteurized Table Butter 500g",
+      "category": "Dairy & Ghee",
+      "unit": "box",
+      "hsn": "0405",
+      "price": 260,
+      "stock": 24,
+      "reserved": 0,
+      "reorderLevel": 10
+    },
+    {
+      "id": 8,
+      "sku": "BEV-001",
+      "name": "Assam CTC Masala Chai 250g",
+      "category": "Beverages & Packaged",
+      "unit": "pkt",
+      "hsn": "0902",
+      "price": 140,
+      "stock": 42,
+      "reserved": 0,
+      "reorderLevel": 15
+    },
+    {
+      "id": 9,
+      "sku": "BEV-002",
+      "name": "Filter Coffee Decoction Blend 500g",
+      "category": "Beverages & Packaged",
+      "unit": "pkt",
+      "hsn": "0901",
+      "price": 310,
+      "stock": 15,
+      "reserved": 0,
+      "reorderLevel": 8
+    },
+    {
+      "id": 10,
+      "sku": "GRN-004",
+      "name": "Organic Kolhapuri Jaggery 1kg",
+      "category": "Staples & Grains",
+      "unit": "block",
+      "hsn": "1701",
+      "price": 85,
+      "stock": 0,
+      "reserved": 0,
+      "reorderLevel": 15
+    },
+    {
+      "id": 11,
+      "sku": "SPC-001",
+      "name": "Byadgi Kashmiri Chilli Powder 500g",
+      "category": "Oils & Spices",
+      "unit": "pkt",
+      "hsn": "0904",
+      "price": 220,
+      "stock": 4,
+      "reserved": 3,
+      "reorderLevel": 10
+    },
+    {
+      "id": 12,
+      "sku": "BEV-003",
+      "name": "Kokum Sherbet Concentrate 750ml",
+      "category": "Beverages & Packaged",
+      "unit": "btl",
+      "hsn": "2106",
+      "price": 180,
+      "stock": 14,
+      "reserved": 0,
+      "reorderLevel": 6
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Demo Alpha",
+      "type": "Retail",
+      "phone": "",
+      "gstin": "",
+      "creditLimit": 10000,
+      "openingBalance": 0,
+      "totalBilled": 2295.3,
+      "totalSettled": 350,
+      "balance": 1945.3
+    },
+    {
+      "id": 2,
+      "name": "Demo Bravo",
+      "type": "Retail",
+      "phone": "",
+      "gstin": "",
+      "creditLimit": 10000,
+      "openingBalance": 0,
+      "totalBilled": 0,
+      "totalSettled": 0,
+      "balance": 0
+    },
+    {
+      "id": 3,
+      "name": "Demo Charlie",
+      "type": "Retail",
+      "phone": "",
+      "gstin": "",
+      "creditLimit": 10000,
+      "openingBalance": 0,
+      "totalBilled": 1102.5,
+      "totalSettled": 0,
+      "balance": 1102.5
+    },
+    {
+      "id": 4,
+      "name": "Demo Delta",
+      "type": "Wholesale",
+      "phone": "",
+      "gstin": "",
+      "creditLimit": 10000,
+      "openingBalance": 0,
+      "totalBilled": 1635.2,
+      "totalSettled": 0,
+      "balance": 1635.2
+    },
+    {
+      "id": 5,
+      "name": "Demo Echo",
+      "type": "Wholesale",
+      "phone": "",
+      "gstin": "",
+      "creditLimit": 10000,
+      "openingBalance": 0,
+      "totalBilled": 726.84,
+      "totalSettled": 0,
+      "balance": 726.84
+    }
+  ],
+  "orders": [
+    {
+      "id": 1001,
+      "date": "20/12/2024",
+      "customer": "Demo Bravo",
+      "customerId": 2,
+      "paymentMode": "cash",
+      "status": "completed",
+      "items": [
+        {
+          "id": 9,
+          "qty": 1,
+          "sku": "BEV-002",
+          "name": "Filter Coffee Decoction Blend 500g",
+          "hsn": "0901",
+          "price": 310
+        },
+        {
+          "id": 3,
+          "qty": 2,
+          "sku": "GRN-003",
+          "name": "Kolhapuri Thick Poha 500g",
+          "hsn": "1104",
+          "price": 48
+        }
+      ],
+      "coupon": "",
+      "subtotal": 406,
+      "discount": 0,
+      "tax": 60.6,
+      "total": 466.6
+    },
+    {
+      "id": 1002,
+      "date": "03/01/2025",
+      "customer": "Demo Charlie",
+      "customerId": 3,
+      "paymentMode": "upi",
+      "status": "completed",
+      "items": [
+        {
+          "id": 1,
+          "qty": 1,
+          "sku": "GRN-001",
+          "name": "Indrayani Basmati Rice 5kg",
+          "hsn": "1006",
+          "price": 640
+        },
+        {
+          "id": 8,
+          "qty": 2,
+          "sku": "BEV-001",
+          "name": "Assam CTC Masala Chai 250g",
+          "hsn": "0902",
+          "price": 140
+        }
+      ],
+      "coupon": "SAVE10",
+      "subtotal": 920,
+      "discount": 92,
+      "tax": 74.16,
+      "total": 902.16
+    },
+    {
+      "id": 1003,
+      "date": "09/01/2025",
+      "customer": "Demo Echo",
+      "customerId": 5,
+      "paymentMode": "khata",
+      "status": "completed",
+      "items": [
+        {
+          "id": 7,
+          "qty": 2,
+          "sku": "DRY-002",
+          "name": "Pasteurized Table Butter 500g",
+          "hsn": "0405",
+          "price": 260
+        },
+        {
+          "id": 4,
+          "qty": 1,
+          "sku": "OIL-001",
+          "name": "Cold-Pressed Sunflower Oil 1L",
+          "hsn": "1512",
+          "price": 190
+        }
+      ],
+      "coupon": "FLAT50",
+      "subtotal": 710,
+      "discount": 50,
+      "tax": 66.84,
+      "total": 726.84
+    },
+    {
+      "id": 1004,
+      "date": "22/01/2025",
+      "customer": "Demo Alpha",
+      "customerId": 1,
+      "paymentMode": "khata",
+      "status": "completed",
+      "items": [
+        {
+          "id": 5,
+          "qty": 2,
+          "sku": "OIL-002",
+          "name": "Cold-Pressed Groundnut Oil 5L",
+          "hsn": "1508",
+          "price": 1120
+        },
+        {
+          "id": 3,
+          "qty": 2,
+          "sku": "GRN-003",
+          "name": "Kolhapuri Thick Poha 500g",
+          "hsn": "1104",
+          "price": 48
+        }
+      ],
+      "coupon": "SAVE10",
+      "subtotal": 2336,
+      "discount": 150,
+      "tax": 109.3,
+      "total": 2295.3
+    },
+    {
+      "id": 1005,
+      "date": "07/02/2025",
+      "customer": "Demo Bravo",
+      "customerId": 2,
+      "paymentMode": "upi",
+      "status": "completed",
+      "items": [
+        {
+          "id": 8,
+          "qty": 2,
+          "sku": "BEV-001",
+          "name": "Assam CTC Masala Chai 250g",
+          "hsn": "0902",
+          "price": 140
+        },
+        {
+          "id": 12,
+          "qty": 1,
+          "sku": "BEV-003",
+          "name": "Kokum Sherbet Concentrate 750ml",
+          "hsn": "2106",
+          "price": 180
+        }
+      ],
+      "coupon": "WELCOME",
+      "subtotal": 460,
+      "discount": 23,
+      "tax": 78.66,
+      "total": 515.66
+    },
+    {
+      "id": 1006,
+      "date": "12/02/2025",
+      "customer": "Demo Delta",
+      "customerId": 4,
+      "paymentMode": "khata",
+      "status": "completed",
+      "items": [
+        {
+          "id": 1,
+          "qty": 2,
+          "sku": "GRN-001",
+          "name": "Indrayani Basmati Rice 5kg",
+          "hsn": "1006",
+          "price": 640
+        },
+        {
+          "id": 7,
+          "qty": 1,
+          "sku": "DRY-002",
+          "name": "Pasteurized Table Butter 500g",
+          "hsn": "0405",
+          "price": 260
+        }
+      ],
+      "coupon": "",
+      "subtotal": 1540,
+      "discount": 0,
+      "tax": 95.2,
+      "total": 1635.2
+    },
+    {
+      "id": 1007,
+      "date": "03/03/2025",
+      "customer": "Demo Charlie",
+      "customerId": 3,
+      "paymentMode": "khata",
+      "status": "pending",
+      "items": [
+        {
+          "id": 6,
+          "qty": 1,
+          "sku": "DRY-001",
+          "name": "A2 Gir Cow Ghee 500ml",
+          "hsn": "0405",
+          "price": 450
+        },
+        {
+          "id": 4,
+          "qty": 3,
+          "sku": "OIL-001",
+          "name": "Cold-Pressed Sunflower Oil 1L",
+          "hsn": "1512",
+          "price": 190
+        }
+      ],
+      "coupon": "",
+      "subtotal": 1020,
+      "discount": 0,
+      "tax": 82.5,
+      "total": 1102.5
+    },
+    {
+      "id": 1008,
+      "date": "17/03/2025",
+      "customer": "Demo Echo",
+      "customerId": 5,
+      "paymentMode": "cash",
+      "status": "completed",
+      "items": [
+        {
+          "id": 9,
+          "qty": 2,
+          "sku": "BEV-002",
+          "name": "Filter Coffee Decoction Blend 500g",
+          "hsn": "0901",
+          "price": 310
+        },
+        {
+          "id": 2,
+          "qty": 1,
+          "sku": "GRN-002",
+          "name": "Unpolished Toor Dal 1kg",
+          "hsn": "0713",
+          "price": 165
+        }
+      ],
+      "coupon": "",
+      "subtotal": 785,
+      "discount": 0,
+      "tax": 119.85,
+      "total": 904.85
+    }
+  ],
+  "settlements": [
+    {
+      "id": 501,
+      "customerId": 1,
+      "customerName": "Demo Alpha",
+      "date": "11/03/2025",
+      "amount": 350,
+      "mode": "cash",
+      "note": "Sample payment"
+    }
+  ],
+  "auditLog": []
+}
